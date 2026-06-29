@@ -1,0 +1,11 @@
+# System and Log files
+*.log
+*.pyc
+__pycache__/
+
+# Infrastructure artifacts
+/dev/
+/proc/
+/sys/
+.env
+keys/
